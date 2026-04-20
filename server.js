@@ -72,7 +72,7 @@ createDB();
 app.use(express.json());
 app.use(cors(
     {
-        origin: "*",
+        origin: "https://blogfrontend-liart.vercel.app/",
         credentials: true
     }
 ));
